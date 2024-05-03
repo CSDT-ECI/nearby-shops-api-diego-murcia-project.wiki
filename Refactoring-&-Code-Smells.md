@@ -4,33 +4,33 @@ En varios puntos del proyecto se puede encontrar codigo comentado que no aporta 
 funcionalidad nueva o algo por el estilo. A continuacion se veran algunos de estos **Code Smells** identificados.
 
 #### 1.1. Clase `DAOAddBalance`
-![Code Smell 01](images/code-smells/commented-code-01.png)
+![image](https://github.com/CSDT-ECI/nearby-shops-api-diego-murcia-project/assets/59943610/2f80bde8-2d9d-43dc-a855-972750656cd4)
 
-![Code Smell 02](images/code-smells/commented-code-02.png)
+![image](https://github.com/CSDT-ECI/nearby-shops-api-diego-murcia-project/assets/59943610/a5119005-d59d-486e-b1a4-fcaa01ae86be)
 
 #### 1.2. Clase `CartItemService`
-![Code Smell 03](images/code-smells/commented-code-03.png)
+![image](https://github.com/CSDT-ECI/nearby-shops-api-diego-murcia-project/assets/59943610/dc55836e-f81b-4f47-af73-c17986a71693)
 
-![Code Smell 04](images/code-smells/commented-code-04.png)
+![image](https://github.com/CSDT-ECI/nearby-shops-api-diego-murcia-project/assets/59943610/df2e3272-d4d8-4cd2-b817-cdb9323c2b71)
 
 #### 1.3. Clase `CartStatsDAO`
-![Code Smell 05](images/code-smells/commented-code-05.png)
+![image](https://github.com/CSDT-ECI/nearby-shops-api-diego-murcia-project/assets/59943610/9fbc6e29-0cc5-408e-b7c4-f83339787fa7)
 
 #### 1.4. Clase `DeliveryAddressService`
-![Code Smell 06](images/code-smells/commented-code-06.png)
+![image](https://github.com/CSDT-ECI/nearby-shops-api-diego-murcia-project/assets/59943610/71a13b95-620c-441b-ad0e-6469953b6808)
 
 ### 2. Funciones largas y Funciones con muchos parametros/funciones
 A lo largo del proyecto se evidencian multiples metodos/funciones que son muy largas, o poseen muchos metodos o tienen
 mas de una sola funcion que va en contra de algunos de los principios *SOLID* y *OOP*.
 
 #### 2.1 Clase `DeliveryAddressService`
-![Code Smell 07](images/code-smells/functions-01.png)
+![image](https://github.com/CSDT-ECI/nearby-shops-api-diego-murcia-project/assets/59943610/7e4a9b8f-67aa-4a44-99ed-a32d77802d11)
 
 #### 2.2 Clase `FavouriteShopResource`
-![Code Smell 08](images/code-smells/functions-02.png)
+![image](https://github.com/CSDT-ECI/nearby-shops-api-diego-murcia-project/assets/59943610/7e28d099-8f7c-49de-b165-3a721f910314)
 
 #### 2.4 Clase `ShopItemByShopDAO`
-![Code Smell 09](images/code-smells/functions-03.png)
+![image](https://github.com/CSDT-ECI/nearby-shops-api-diego-murcia-project/assets/59943610/a04463ba-4133-4e40-9b49-dd074ab916e3)
 
 ## Tecnicas de Refactoring
 ### 1. Clean Architecture
