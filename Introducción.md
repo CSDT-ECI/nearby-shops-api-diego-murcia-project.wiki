@@ -1,4 +1,3 @@
-# Introducción
 Este proyecto es una API que permite, en terminos generales, encontrar restaurantes cercanos.
 
 Este proyecto sera usado a lo largo del curso de **Calidad de Software y Gestion de Deuda Tecnica** para ser analizado y
